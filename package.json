@@ -1,0 +1,30 @@
+{
+  "name": "nexus",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "tsx test.ts",
+    "dev": "vite",
+    "build": "tsc && vite build --base=/nexus/",
+    "benchmark": "tsx benchmark.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "idb-keyval": "^6.3.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
